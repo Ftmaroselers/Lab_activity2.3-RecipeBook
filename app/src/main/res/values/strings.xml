@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Recipe Book</string>
+
+    <!-- EditText hints -->
+    <string name="hint_recipe_title">Recipe Title</string>
+    <string name="hint_recipe_description">Recipe Description</string>
+
+    <!-- Buttons -->
+    <string name="btn_add_sweet">Add Sweet</string>
+    <string name="btn_add_savory">Add Savory</string>
+
+    <!-- Dialog -->
+    <string name="dialog_ok">OK</string>
+
+    <!-- Section titles (used by flavor) -->
+    <string name="flavor_sweet">SWEET</string>
+    <string name="flavor_savory">SAVORY</string>
+</resources>
